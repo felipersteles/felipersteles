@@ -1,22 +1,22 @@
 {
   "username": "felipersteles",
-  "generated_at": "2026-12-25T13:54:32Z",
+  "generated_at": "2026-12-26T13:13:33Z",
   "range": {
     "start": "2025-12-21",
+    "end": "2026-12-26"
+  },
+  "total_contributions": 2697,
+  "active_days": 274,
+  "avg_per_active_day": 9.8,
+  "current_streak": {
+    "length": 118,
+    "start": "2026-08-30",
     "end": "2026-12-25"
   },
-  "total_contributions": 2696,
-  "active_days": 273,
-  "avg_per_active_day": 9.9,
-  "current_streak": {
-    "length": 117,
-    "start": "2026-08-30",
-    "end": "2026-12-24"
-  },
   "longest_streak": {
-    "length": 117,
+    "length": 118,
     "start": "2026-08-30",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "best_day": {
     "date": "2026-09-23",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 222
+      "total": 223
     }
   ],
   "days": [
@@ -1555,6 +1555,10 @@
     },
     {
       "date": "2026-12-25",
+      "count": 1
+    },
+    {
+      "date": "2026-12-26",
       "count": 0
     }
   ]
